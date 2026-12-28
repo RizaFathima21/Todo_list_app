@@ -1,0 +1,205 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Main Container */
+.container {
+    background: white;
+    width: 90%;
+    max-width: 850px;
+    min-height: 450px;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+/* Input Section */
+.input-section {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* Input Box */
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 18px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 18px;
+}
+
+input:focus {
+    border-color: #764ba2;
+}
+
+/* Buttons */
+button {
+    border: none;
+    padding: 16px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+    transform: scale(1.03);
+}
+
+/* Add Button */
+.input-section button {
+    background: #764ba2;
+}
+
+/* Task Information */
+.task-info {
+    display: flex;
+    justify-content: space-between;
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+}
+
+/* Individual Task */
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #f3f3f3;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* Task Text */
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* Completed Task */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Task Buttons */
+.task-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+/* Complete Button */
+.complete-btn {
+    background: #28a745;
+}
+
+/* Edit Button */
+.edit-btn {
+    background: #2196F3;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #e53935;
+}
+
+/* Empty Message */
+#emptyMessage {
+    text-align: center;
+    color: #888;
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 25px 18px;
+        min-height: auto;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .task-info {
+        font-size: 14px;
+    }
+
+    li {
+        flex-wrap: wrap;
+        font-size: 15px;
+    }
+
+    .task-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .task-actions button {
+        padding: 10px 13px;
+        font-size: 13px;
+    }
+}
